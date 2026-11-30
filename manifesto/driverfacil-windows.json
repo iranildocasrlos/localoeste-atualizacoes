@@ -1,0 +1,11 @@
+{
+  "app": "driverfacil",
+  "plataforma": "windows",
+  "versao": "2.0.0",
+  "compilacao": 7,
+  "url": "https://github.com/iranildocasrlos/localoeste-atualizacoes/releases/download/driverfacil-windows-v2.0.0/DriverFacil-Setup-2.0.0.exe",
+  "sha256": "20c1a7e5edf3054a1685fde20c8b41f432e03624aa8a812f3eba7bdb647db59a",
+  "tamanho": 67111624,
+  "notas": "Visual novo de vidro, instalador e atualização automática",
+  "data": "2026-11-30T14:10:07+00:00"
+}
