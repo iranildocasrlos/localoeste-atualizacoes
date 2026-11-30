@@ -1,0 +1,11 @@
+{
+  "app": "interceptor",
+  "plataforma": "windows",
+  "versao": "1.0.2",
+  "compilacao": 3,
+  "url": "https://github.com/iranildocasrlos/localoeste-atualizacoes/releases/download/interceptor-windows-v1.0.2/Interceptor-Setup-1.0.2.exe",
+  "sha256": "2ae7bb42da0e5f8b66896ca87952fb589fc0958c620129c62d3ba89911f3eea7",
+  "tamanho": 67129027,
+  "notas": "Verificador de atualizações automáticas, banco próprio do MalwareBazaar e botões com cantos de 10 px.",
+  "data": "2026-11-30T02:10:39+00:00"
+}
