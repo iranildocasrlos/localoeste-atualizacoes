@@ -1,11 +1,11 @@
 {
   "app": "interceptor",
   "plataforma": "windows",
-  "versao": "1.0.3",
-  "compilacao": 4,
-  "url": "https://github.com/iranildocasrlos/localoeste-atualizacoes/releases/download/interceptor-windows-v1.0.3/Interceptor-Setup-1.0.3.exe",
-  "sha256": "11d18b074b2f3056562301d2b17d85b81ed7c64710afaf76da73e9149c11af83",
-  "tamanho": 67128699,
-  "notas": "Corrige a instalação do YARA-X no Windows (pegava o pacote errado) e, com isso, o download das assinaturas do ClamAV.",
-  "data": "2026-11-30T02:17:57+00:00"
+  "versao": "1.0.4",
+  "compilacao": 5,
+  "url": "https://github.com/iranildocasrlos/localoeste-atualizacoes/releases/download/interceptor-windows-v1.0.4/Interceptor-Setup-1.0.4.exe",
+  "sha256": "23c5734c2194bfa2f0142fb8849d01262a2f5c8a1d83bb0851a708c922cdda37",
+  "tamanho": 67132977,
+  "notas": "Regras YARA só com licença que permite uso comercial (créditos aos autores em CREDITS.txt).",
+  "data": "2026-11-30T03:09:51+00:00"
 }
