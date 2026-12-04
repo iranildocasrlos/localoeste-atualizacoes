@@ -1,11 +1,11 @@
 {
   "app": "interceptor",
   "plataforma": "windows",
-  "versao": "1.0.4",
-  "compilacao": 5,
-  "url": "https://github.com/iranildocasrlos/localoeste-atualizacoes/releases/download/interceptor-windows-v1.0.4/Interceptor-Setup-1.0.4.exe",
-  "sha256": "23c5734c2194bfa2f0142fb8849d01262a2f5c8a1d83bb0851a708c922cdda37",
-  "tamanho": 67132977,
-  "notas": "Regras YARA só com licença que permite uso comercial (créditos aos autores em CREDITS.txt).",
-  "data": "2026-11-30T03:09:51+00:00"
+  "versao": "1.1.0",
+  "compilacao": 7,
+  "url": "https://github.com/iranildocasrlos/localoeste-atualizacoes/releases/download/interceptor-windows-v1.1.0/Interceptor-Setup-1.1.0.exe",
+  "sha256": "3731305f22fa877062eb4ae7ee047d2ffeb0acf0ffd00208cc4bd58ad66648da",
+  "tamanho": 67197079,
+  "notas": "Nova aba Otimizar: inicialização mais rápida, limpeza de temporários e caches, restos de programas, desinstalador completo e atualizações de madrugada. Tudo que sai fica 30 dias na Reserva.",
+  "data": "2026-12-04T21:35:41+00:00"
 }
