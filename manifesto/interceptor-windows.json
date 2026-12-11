@@ -1,11 +1,11 @@
 {
   "app": "interceptor",
   "plataforma": "windows",
-  "versao": "1.1.0",
-  "compilacao": 7,
-  "url": "https://github.com/iranildocasrlos/localoeste-atualizacoes/releases/download/interceptor-windows-v1.1.0/Interceptor-Setup-1.1.0.exe",
-  "sha256": "3731305f22fa877062eb4ae7ee047d2ffeb0acf0ffd00208cc4bd58ad66648da",
-  "tamanho": 67197079,
-  "notas": "Nova aba Otimizar: inicialização mais rápida, limpeza de temporários e caches, restos de programas, desinstalador completo e atualizações de madrugada. Tudo que sai fica 30 dias na Reserva.",
-  "data": "2026-12-04T21:35:41+00:00"
+  "versao": "1.1.1",
+  "compilacao": 8,
+  "url": "https://github.com/iranildocasrlos/localoeste-atualizacoes/releases/download/interceptor-windows-v1.1.1/Interceptor-Setup-1.1.1.exe",
+  "sha256": "be0d11ed0717bb5f9ea0e2b392cc0d16bff1deccc9a5f10238f58bd9833f63e5",
+  "tamanho": 66249069,
+  "notas": "O Windows pede a permissão de administrador uma vez só, na instalação; depois o Interceptor abre sem perguntar de novo.",
+  "data": "2026-12-11T19:34:08+00:00"
 }
