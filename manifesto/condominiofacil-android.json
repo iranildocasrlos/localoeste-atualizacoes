@@ -1,0 +1,11 @@
+{
+  "app": "condominiofacil",
+  "plataforma": "android",
+  "versao": "1.4.0",
+  "compilacao": 10,
+  "url": "https://github.com/iranildocasrlos/localoeste-atualizacoes/releases/download/condominiofacil-android-v1.4.0/CondominioFacil-1.4.0-build10.apk",
+  "sha256": "70346c53a8966ccc1d7042a19b53c7d14961501af3752003ff30e663b738dad9",
+  "tamanho": 55234792,
+  "notas": "Enquetes mostram o resultado, convite do visitante vai como imagem e o app passa a se atualizar sozinho.",
+  "data": "2026-12-11T01:04:51+00:00"
+}
