@@ -1,0 +1,11 @@
+{
+  "app": "cfportaria",
+  "plataforma": "android",
+  "versao": "1.4.0",
+  "compilacao": 10,
+  "url": "https://github.com/iranildocasrlos/localoeste-atualizacoes/releases/download/cfportaria-android-v1.4.0/CFPortaria-1.4.0-build10.apk",
+  "sha256": "5e95b4784fe3829ed8a549d6b75b53f7a41b6d9b7b1289dcca0873225dfec647",
+  "tamanho": 55234868,
+  "notas": "Enquetes mostram o resultado, convite do visitante vai como imagem e o app passa a se atualizar sozinho.",
+  "data": "2026-12-11T01:05:02+00:00"
+}
