@@ -1,11 +1,11 @@
 {
   "app": "driverfacil",
   "plataforma": "windows",
-  "versao": "2.0.0",
-  "compilacao": 7,
-  "url": "https://github.com/iranildocasrlos/localoeste-atualizacoes/releases/download/driverfacil-windows-v2.0.0/DriverFacil-Setup-2.0.0.exe",
-  "sha256": "20c1a7e5edf3054a1685fde20c8b41f432e03624aa8a812f3eba7bdb647db59a",
-  "tamanho": 67111624,
-  "notas": "Visual novo de vidro, instalador e atualização automática",
-  "data": "2026-11-30T14:10:07+00:00"
+  "versao": "2.1.0",
+  "compilacao": 9,
+  "url": "https://github.com/iranildocasrlos/localoeste-atualizacoes/releases/download/driverfacil-windows-v2.1.0/LocalDriver-Setup-2.1.0.exe",
+  "sha256": "2a938cfd29c33a2a939384263d516c10c2042c1988eb6a25ea0308e142da9a58",
+  "tamanho": 66163422,
+  "notas": "DriverFacil agora se chama LocalDriver. A atualização troca a instalação antiga, apaga a pasta e os atalhos velhos e leva as suas preferências. O Windows pede a permissão de administrador uma vez só, na instalação.",
+  "data": "2026-12-11T19:34:42+00:00"
 }
