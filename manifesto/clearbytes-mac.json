@@ -1,11 +1,11 @@
 {
   "app": "clearbytes",
   "plataforma": "mac",
-  "versao": "1.1.0",
-  "compilacao": 8,
-  "url": "https://github.com/iranildocasrlos/localoeste-atualizacoes/releases/download/clearbytes-mac-v1.1.0/ClearBytes-1.1.0-mac.zip",
-  "sha256": "996a789648d98a2d1c34c3a15291b184b4b64969ed91b72506d8207e0db30636",
-  "tamanho": 1403119,
-  "notas": "Primeira versão do ClearBytes, o novo nome do Faxina: mostra o que ocupa o disco e limpa só o que você escolher.",
-  "data": "2026-12-11T19:35:21+00:00"
+  "versao": "1.1.1",
+  "compilacao": 9,
+  "url": "https://github.com/iranildocasrlos/localoeste-atualizacoes/releases/download/clearbytes-mac-v1.1.1/ClearBytes-1.1.1-mac.zip",
+  "sha256": "3bdd7c4c4b2144fea71a4f2b2e5bbbe09a90886f0a8077cdfa3aa4078447656c",
+  "tamanho": 1814212,
+  "notas": "Agora funciona também nos Macs com chip Apple (M1 em diante), além dos Macs Intel.",
+  "data": "2026-12-11T19:38:55+00:00"
 }
