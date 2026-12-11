@@ -1,11 +1,11 @@
 {
   "app": "interceptor",
   "plataforma": "mac",
-  "versao": "1.1.1",
-  "compilacao": 10,
-  "url": "https://github.com/iranildocasrlos/localoeste-atualizacoes/releases/download/interceptor-mac-v1.1.1/Interceptor-mac-1.1.1.zip",
-  "sha256": "2ae7ebf58c06a851d3eec1990d580bb81f9d46c9ff9a941bfb9187136229606c",
-  "tamanho": 1638787,
-  "notas": "Regras YARA só com licença que permite uso comercial (créditos aos autores); ajustes internos.",
-  "data": "2026-11-30T03:09:30+00:00"
+  "versao": "1.1.2",
+  "compilacao": 12,
+  "url": "https://github.com/iranildocasrlos/localoeste-atualizacoes/releases/download/interceptor-mac-v1.1.2/Interceptor-mac-1.1.2.zip",
+  "sha256": "1f669d7c2077424aad8eafb5b9eebc04ff228bca613cef7367472d350e591e2c",
+  "tamanho": 2170812,
+  "notas": "Agora funciona também nos Macs com chip Apple (M1 em diante), além dos Macs Intel.",
+  "data": "2026-12-11T19:39:10+00:00"
 }
